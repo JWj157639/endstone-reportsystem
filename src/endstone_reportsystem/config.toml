@@ -1,0 +1,25 @@
+# Language used for messages and GUI forms.
+# "auto" follows each player's client locale; "zh_CN" and "en_US" force a language.
+# 消息和表单使用的语言："auto" 跟随玩家客户端，"zh_CN" / "en_US" 强制指定语言。
+language = "auto"
+
+# Maximum number of reports shown in the staff GUI (/reports).
+# 管理界面（/reports）最多显示的举报条数。
+history_limit = 10
+
+[commands]
+report = true       # Allow /report
+reports = true      # Allow /reports (staff)
+reportlang = true   # Allow /reportlang
+
+# Whether online staff receive a chat notification for every new report.
+# 是否向在线管理员发送举报通知。
+staff_notifications = true
+
+# Seconds a player must wait between two reports.
+# 玩家两次举报之间需要等待的秒数。
+cooldown = 60
+
+# CSV file (inside the plugin data folder) where reports are stored.
+# 举报记录保存的 CSV 文件名（位于插件数据目录）。
+data_file = "reports.csv"
